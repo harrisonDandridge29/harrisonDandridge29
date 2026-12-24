@@ -11,7 +11,7 @@ My interests range across the stretches of GIS, including web mapping, environme
 ### [redistricting](https://github.com/leehach/redistricting)
 A Python package for generating and analyzing electoral redistricting plans, built by an 8-person team in Temple's GIS Application Development course (Fall 2026).
 
-**My contributions:**
+**My group contributions:**
 - **County splitting:** split counties, split intersections, spill ratio, and county Herfindahl-Hirschman Index
 - **Competitiveness:** number of districts where the two-party vote is within 5 points
 - **Responsiveness:** change in seat share per statewide vote swing
@@ -20,4 +20,4 @@ A Python package for generating and analyzing electoral redistricting plans, bui
 
 The tools were applied to 50 citizen-drawn Pennsylvania Senate plans using 2020 Census and VEST election data.
 
-**Built with:** Python, pandas, GeoPandas, PyQt, pytest, Git
+**Built with:** Python, Git, GeoPandas, Pandas, PyQt, pytest
