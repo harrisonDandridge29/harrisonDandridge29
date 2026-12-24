@@ -2,7 +2,7 @@
 
 I'm a graduate student in Temple University's Professional Science Master's program in Geospatial Data Science, with a B.A. in Geography and Urban Studies from Temple. I'm also a student-athlete and team captain on Temple's NCAA Division I Men's Soccer team.
 
-My interests are GIS, web mapping, environmental analysis, and data analytics. I've worked as an Environmental Data Intern at Paces and a GIS Intern with the City of Roanoke. 
+My interests range across the stretches of GIS, including web mapping, environmental analysis, and data analytics. I've worked as an Environmental Data Intern at Paces and a GIS Intern with the City of Roanoke. 
 
 [Portfolio](https://harrisondandridge29.github.io/) | [LinkedIn](https://www.linkedin.com/harrison-dandridge/)
 
